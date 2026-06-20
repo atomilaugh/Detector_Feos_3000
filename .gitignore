@@ -1,0 +1,19 @@
+# Entornos virtuales (¡Esta es la más importante!)
+.venv/
+venv/
+ENV/
+env/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración de VS Code
+.vscode/
+
+# Archivos del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
